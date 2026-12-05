@@ -1,0 +1,6 @@
+{
+  "name": "المعجم القانوني — حفظ المصطلحات القانونية",
+  "description": "تطبيق ويب عربي يعمل بدون إنترنت لحفظ 536 مصطلحًا قانونيًا بنظام التكرار المتباعد والاختبارات التفاعلية والكتابة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

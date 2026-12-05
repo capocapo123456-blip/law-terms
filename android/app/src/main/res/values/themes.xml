@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.LegalGlossary" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:statusBarColor">#1B365D</item>
+        <item name="android:windowBackground">#F6F5F0</item>
+    </style>
+</resources>
